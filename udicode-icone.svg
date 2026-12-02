@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Udicode Studio">
+  <!-- Udicode Studio: "U_" — o U de traço reto e o cursor de terminal em Lima Sinal.
+       Cores oficiais: musgo-profundo #26331a, papel #ffffff, lima-sinal #c6f135. Cantos retos. -->
+  <rect width="64" height="64" fill="#26331a"/>
+  <path d="M14 16.5V47.5H36V16.5" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="42.5" y="45.5" width="11.5" height="5.75" fill="#c6f135"/>
+</svg>

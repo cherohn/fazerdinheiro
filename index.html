@@ -3,79 +3,315 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fc">
-  <meta name="description" content="Sites, lojas virtuais e soluções digitais sob medida. Conheça os serviços da Órbita Web e solicite um orçamento para seu projeto.">
+  <title>Udicode Studio | Sites e presença digital para o seu negócio</title>
+  <meta name="description" content="Udicode Studio: equipe de desenvolvimento web em Uberlândia, no Triângulo Mineiro. Sites institucionais, landing pages, lojas virtuais e presença no Google, com atendimento direto de quem faz, online ou presencial.">
+  <meta name="theme-color" content="#26331a">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Órbita Web — Ideias que ganham espaço na internet">
-  <meta property="og:description" content="Desenvolvimento web próximo, estratégico e feito para o seu próximo passo.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80">
-  <title>Órbita Web — Ideias que ganham espaço na internet</title>
-  <!-- Fonte opcional: o site funciona com fontes do sistema se estiver offline. -->
+  <meta property="og:site_name" content="Udicode Studio">
+  <meta property="og:title" content="Udicode Studio | Você fala direto com quem faz o seu site">
+  <meta property="og:description" content="Sites, lojas virtuais e presença no Google para negócios de Uberlândia e do Triângulo Mineiro. Valores e prazos de referência na página.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="udicode-icone.svg">
+  <script>
+    /* Aplica o tema salvo antes da pintura, para não piscar. */
+    try { var t = localStorage.getItem('orbita-theme-v2'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="orbitaweb-icone.svg">
   <link rel="stylesheet" href="style.css">
+  <script src="orbita.config.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="header">
-    <nav class="nav container" aria-label="Navegação principal">
-      <a class="brand" href="#inicio" aria-label="Órbita Web, início"><span class="brand-mark"><img src="orbitaweb-icone.svg" alt="" width="34" height="34"></span><span data-brand>Órbita Web</span></a>
-      <div class="nav-links" id="nav-links"><a href="#sobre">Quem somos</a><a href="#servicos">Serviços</a><a href="#pacotes">Pacotes</a><a href="#montador">Monte seu projeto</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a></div>
-      <div class="nav-actions"><a class="btn btn-small" href="#contato">Pedir orçamento <span aria-hidden="true">↗</span></a><button class="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Alternar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></svg></button><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
-    </nav>
-  </header>
-  <main id="conteudo">
-    <section class="hero" id="inicio"><div class="container hero-grid">
-      <div class="reveal"><span class="eyebrow">Seu próximo passo começa aqui</span><h1>Ideias que ganham <span class="gradient">espaço</span> na internet.</h1><p class="hero-copy">Criamos experiências digitais que aproximam sua marca das pessoas e ajudam seu negócio a crescer.</p><div class="hero-buttons"><a class="btn" href="#contato">Crie seu projeto <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="#servicos">Ver serviços <span aria-hidden="true">↓</span></a></div><div class="hero-proof"><span class="proof-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Do primeiro papo à publicação, lado a lado.</span></div></div>
-      <div class="hero-art reveal"><img class="hero-image" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85" alt="Mesa com computador mostrando gráficos e métricas de um projeto digital" fetchpriority="high"><div class="float-card float-one"><span class="float-icon">✦</span><span>Feito para você<small>Estratégia com propósito</small></span></div><div class="float-card float-two"><span class="float-icon">↗</span><span>Ideia no ar<small>Pronta para crescer</small></span></div></div>
-    </div></section>
-    <section class="section" id="sobre"><div class="container about-grid"><div class="about-visual reveal"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="Equipe colaborando em torno de uma mesa" loading="lazy"></div><div class="about-copy reveal"><span class="eyebrow">Quem somos</span><h2>Seu time digital, por perto.</h2><p>Somos a Órbita Web, uma equipe independente que transforma boas ideias em experiências digitais úteis, bonitas e acessíveis. Unimos estratégia, design e tecnologia para criar soluções que fazem sentido para o seu negócio e para quem usa.</p><p>Trabalhamos com conversa aberta, etapas claras e cuidado em cada detalhe — para que você se sinta parte do projeto do começo ao fim.</p><div class="team" aria-label="Integrantes da equipe"><div class="person"><span class="avatar" aria-hidden="true">A</span><span><strong>Ana Costa</strong><small>Estratégia & design</small></span></div><div class="person"><span class="avatar" aria-hidden="true">R</span><span><strong>Rafa Lima</strong><small>Desenvolvimento</small></span></div></div></div></div></section>
-    <section class="section services-section" id="servicos"><div class="container"><div class="section-heading"><div><span class="eyebrow">O que fazemos</span><h2>Seu negócio merece uma presença digital à altura.</h2><p class="section-intro">Planejamos, criamos e colocamos no ar experiências digitais que ajudam sua marca a ser encontrada, conquistar confiança e crescer.</p></div><a class="btn btn-outline" href="#contato">Converse com a gente <span aria-hidden="true">↗</span></a></div><div class="service-highlights reveal"><div class="service-highlight"><span class="highlight-number">01</span><div><strong>Entendemos seu momento</strong><small>Objetivos, público e prioridades</small></div></div><div class="service-highlight"><span class="highlight-number">02</span><div><strong>Criamos com intenção</strong><small>Design claro e tecnologia útil</small></div></div><div class="service-highlight"><span class="highlight-number">03</span><div><strong>Colocamos para crescer</strong><small>Entrega, orientação e suporte</small></div></div></div><div class="service-grid">
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></span><h3>Site institucional</h3><div class="service-price">R$ 979,99</div><p>Apresente sua empresa com clareza e credibilidade.</p><ul><li>Páginas essenciais</li><li>Design responsivo</li><li>Formulário de contato</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 2 a 4 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Site institucional">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><path d="M4 20V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v15M8 8h8M8 12h5M8 16h8"/></svg></span><h3>Landing page</h3><div class="service-price">R$ 499,00</div><p>Uma página focada em apresentar sua oferta e gerar ação.</p><ul><li>Copy e estrutura estratégica</li><li>Integração com formulários</li><li>Configuração de conversão</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 1 a 3 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Landing page">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></span><h3>Site completo</h3><div class="service-price">A partir de R$ 1.200,00</div><p>Conteúdo organizado e recursos para acompanhar seu crescimento.</p><ul><li>Várias páginas e seções</li><li>Blog ou área de conteúdo</li><li>SEO e analytics iniciais</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 4 a 8 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Site completo">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg></span><h3>Marketplace / e-commerce</h3><div class="service-price">A partir de R$ 1.799,00</div><p>Venda online com uma jornada de compra segura e simples.</p><ul><li>Catálogo e páginas de produto</li><li>Pagamento e entrega integrados</li><li>Painel para gestão de pedidos</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 6 a 12 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Marketplace / e-commerce">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="5"/></svg></span><h3>Melhoria de site</h3><div class="service-price">A partir de R$ 249,90</div><p>Uma nova fase para seu site atual, com foco no que precisa evoluir.</p><ul><li>Velocidade e responsividade</li><li>Design e experiência</li><li>SEO técnico e conteúdo</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 1 a 6 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Melhoria de site existente">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8m0-12.8L5.6 18.4"/></svg></span><h3>Projeto sob medida / único</h3><div class="service-price">De R$ 1.000,00 a R$ 2.500,00</div><p>Uma solução original para uma necessidade fora do comum.</p><ul><li>Descoberta e prototipagem</li><li>Funcionalidades personalizadas</li><li>Construção em etapas</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> definido no escopo</div><a class="btn btn-small js-service-link" href="#contato" data-service="Projeto sob medida">Solicitar orçamento</a><div class="premium-block"><div class="premium-heading"><span>Complementos Premium</span><span class="premium-badge">✦ Premium</span></div><div class="premium-item"><div class="premium-item-title"><span class="icon" aria-hidden="true">◎</span><span>Plano de Social Media</span></div><p>Presença consistente nas redes com conteúdo pensado para sua marca.</p><ul><li>Planejamento de conteúdo</li><li>Criação de posts e artes</li><li>Calendário mensal de publicações</li><li>Relatório de resultados</li></ul><a class="btn btn-small js-service-link" href="#contato" data-service="Plano de Social Media">Solicitar orçamento</a></div><div class="premium-item"><div class="premium-item-title"><span class="icon" aria-hidden="true">✧</span><span>Bot de Atendimento</span></div><p>Atendimento automatizado no WhatsApp e/ou site, sempre que precisar.</p><ul><li>Respostas a dúvidas frequentes</li><li>Qualificação de contatos</li><li>Encaminhamento para atendente humano</li></ul><a class="btn btn-small js-service-link" href="#contato" data-service="Bot de Atendimento">Solicitar orçamento</a></div></div></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><h3>Google Meu Negócio</h3><p>Mais presença local para as pessoas encontrarem sua empresa.</p><ul><li>Criação ou otimização do perfil</li><li>Estratégia para avaliações</li><li>Integração com o site</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 1 a 2 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Google Meu Negócio">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="15" rx="2"/><path d="M7 9h5M7 13h5m7-3 2 2 3-4"/></svg></span><h3>Site + Google Meu Negócio</h3><p>Uma presença digital conectada, do mapa ao seu próprio site.</p><ul><li>Site institucional ou landing page</li><li>Perfil local otimizado</li><li>Links e informações alinhados</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> 3 a 6 semanas</div><a class="btn btn-small js-service-link" href="#contato" data-service="Pacote Site + Google Meu Negócio">Solicitar orçamento</a></article>
-      <article class="service-card reveal"><span class="service-icon icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="15" rx="2"/><path d="M7 9h5M7 13h5m7-3 2 2 3-4"/></svg></span><span class="package-badge">Mais completo</span><h3>Site + Google Meu Negócio + Social Media</h3><p>Uma presença digital conectada, da busca local às redes sociais.</p><ul><li>Site institucional ou landing page</li><li>Perfil local otimizado</li><li>Planejamento e conteúdo para redes</li><li>Links e informações alinhados</li></ul><div class="service-meta"><strong>Prazo estimado:</strong> definido após o escopo</div><a class="btn btn-small js-service-link" href="#contato" data-service="Pacote Site + Google Meu Negócio + Social Media">Solicitar orçamento</a></article>
-    </div></div></section>
-    <section class="section packages-section" id="pacotes"><div class="container"><span class="eyebrow">Escopo que acompanha sua ideia</span><h2>Pacotes que podem crescer com você.</h2><p class="section-intro">Os valores acima são referências por categoria. Em cada serviço, montamos uma proposta Básica, Completa ou Premium de acordo com páginas, recursos e integrações escolhidos.</p><div class="package-grid"><article class="package-card reveal"><span class="package-label">Básico</span><h3>Comece com o essencial.</h3><p>Uma presença online clara, rápida e pronta para apresentar seu trabalho.</p><ul><li>Estrutura e páginas essenciais</li><li>Layout responsivo</li><li>Contato por formulário ou WhatsApp</li><li>Publicação e ajustes combinados</li></ul><p class="package-includes"><strong>Opcionais:</strong> blog, painel administrativo, pagamentos e integrações.</p></article><article class="package-card package-featured reveal"><span class="package-label">Completo</span><h3>Mais conteúdo e autonomia.</h3><p>Para negócios que precisam de mais páginas e recursos para operar.</p><ul><li>Conteúdo e páginas ampliados</li><li>SEO inicial e organização de conteúdo</li><li>Blog ou área de novidades</li><li>Painel administrativo conforme escopo</li></ul><p class="package-includes"><strong>Opcionais:</strong> pagamentos online, login e integrações externas.</p></article><article class="package-card reveal"><span class="package-label premium-label">Premium</span><h3>Uma experiência sob medida.</h3><p>Funcionalidades e integrações planejadas para uma operação mais completa.</p><ul><li>Recursos personalizados</li><li>Pagamento e fluxos automatizados</li><li>Integrações com ferramentas externas</li><li>SEO, performance e acessibilidade</li></ul><p class="package-includes"><strong>Opcionais:</strong> Social Media e Bot de Atendimento.</p></article></div><p class="package-note">Prazo e escopo são definidos na proposta após o briefing. Todos os projetos incluem alinhamento, desenvolvimento, entrega e suporte inicial.</p></div></section>
-    <section class="section" id="montador"><div class="container"><span class="eyebrow">Do seu jeito</span><h2>Monte seu projeto.</h2><p class="section-intro">Marque o que você imagina para sua solução. A gente continua a conversa com essas ideias em mãos.</p><div class="builder"><div class="module-panel"><h3>O que seu projeto precisa?</h3><p>Escolha quantos módulos quiser. Você pode ajustar tudo depois.</p><div class="module-grid" id="module-grid">
-      <div class="module-option"><input type="checkbox" class="js-module-input" id="m-blog" value="Blog / área de conteúdo"><label for="m-blog"><span class="check-square">✓</span><span class="module-label">Blog / conteúdo</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-payment" value="Pagamento online"><label for="m-payment"><span class="check-square">✓</span><span class="module-label">Pagamento online</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-admin" value="Painel administrativo"><label for="m-admin"><span class="check-square">✓</span><span class="module-label">Painel administrativo</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-login" value="Login de usuários"><label for="m-login"><span class="check-square">✓</span><span class="module-label">Login de usuários</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-whatsapp" value="Integração com WhatsApp"><label for="m-whatsapp"><span class="check-square">✓</span><span class="module-label">Integração com WhatsApp</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-seo" value="SEO e performance"><label for="m-seo"><span class="check-square">✓</span><span class="module-label">SEO e performance</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-gmb" value="Google Meu Negócio"><label for="m-gmb"><span class="check-square">✓</span><span class="module-label">Google Meu Negócio</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-booking" value="Agendamento online"><label for="m-booking"><span class="check-square">✓</span><span class="module-label">Agendamento online</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-integrations" value="Integrações com outras ferramentas"><label for="m-integrations"><span class="check-square">✓</span><span class="module-label">Integrações externas</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-accessibility" value="Acessibilidade"><label for="m-accessibility"><span class="check-square">✓</span><span class="module-label">Acessibilidade</span></label></div>
-      <h4 class="module-category">Premium <span class="premium-badge">✦ Complementos</span></h4>
-      <div class="module-option"><input type="checkbox" class="js-module-input" id="m-social" value="Plano de Social Media"><label for="m-social"><span class="check-square">✓</span><span class="module-label">Plano de Social Media</span></label></div><div class="module-option"><input type="checkbox" class="js-module-input" id="m-bot" value="Bot de Atendimento"><label for="m-bot"><span class="check-square">✓</span><span class="module-label">Bot de Atendimento</span></label></div>
-      </div></div><aside class="summary-panel" aria-live="polite"><h3>Seu resumo</h3><p>Estas são as ideias que você selecionou:</p><div class="summary-list" id="summary-list"><span class="empty-summary">Nenhum módulo selecionado ainda.</span></div><a class="btn" id="builder-whatsapp" href="#contato" target="_blank" rel="noopener">Conversar sobre meu projeto <span aria-hidden="true">↗</span></a><p class="summary-hint">A mensagem abre no WhatsApp sem valores ou compromisso.</p></aside></div></div></section>
-    <section class="section process-section" id="processo"><div class="container"><span class="eyebrow">Sem mistério</span><h2>Como funciona.</h2><p class="section-intro">Um caminho transparente, com você por perto em cada decisão.</p><div class="steps"><article class="step reveal"><span class="step-number">01</span><h3>Briefing</h3><p>Entendemos seus objetivos, público e prioridades.</p></article><article class="step reveal"><span class="step-number">02</span><h3>Proposta</h3><p>Desenhamos o escopo, etapas e próximos passos.</p></article><article class="step reveal"><span class="step-number">03</span><h3>Desenvolvimento</h3><p>Criamos, compartilhamos e ajustamos juntos.</p></article><article class="step reveal"><span class="step-number">04</span><h3>Entrega</h3><p>Publicamos e orientamos você para seguir em frente.</p></article><article class="step reveal"><span class="step-number">05</span><h3>Suporte</h3><p>Continuamos por perto para apoiar a evolução.</p></article></div></div></section>
-    <section class="section" id="portfolio"><div class="container"><div class="section-heading"><div><span class="eyebrow">Trabalho que dá orgulho</span><h2>Alguns projetos.</h2><p class="section-intro">Uma seleção de conceitos e trabalhos para mostrar possibilidades. Troque pelos projetos reais da sua equipe.</p></div><a class="download" href="catalogo.pdf" download>↓ Baixar catálogo em PDF</a></div><div class="portfolio-grid">
-      <article class="project reveal"><div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=850&q=80" alt="Exemplo de interface de loja virtual" loading="lazy"><span class="project-type">E-commerce</span></div><div class="project-info"><div><h3>Casa Nativa</h3><p>Loja virtual · conceito</p></div><a class="project-link" href="#contato" aria-label="Saiba mais sobre Casa Nativa">↗</a></div></article>
-      <article class="project reveal"><div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=850&q=80" alt="Espaço de trabalho moderno para empresa criativa" loading="lazy"><span class="project-type">Institucional</span></div><div class="project-info"><div><h3>Estúdio Norte</h3><p>Site institucional · conceito</p></div><a class="project-link" href="#contato" aria-label="Saiba mais sobre Estúdio Norte">↗</a></div></article>
-      <article class="project reveal"><div class="project-img-wrap"><img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=850&q=80" alt="Composição de identidade visual e design" loading="lazy"><span class="project-type">Landing page</span></div><div class="project-info"><div><h3>Fluxo Finanças</h3><p>Landing page · conceito</p></div><a class="project-link" href="#contato" aria-label="Saiba mais sobre Fluxo Finanças">↗</a></div></article>
-    </div></div></section>
-    <section class="section" id="faq"><div class="container faq-layout"><div><span class="eyebrow">Dúvidas comuns</span><h2>Perguntas frequentes.</h2><p class="section-intro">Quer entender melhor antes de começar? Estas respostas ajudam a dar o primeiro passo.</p><a class="btn btn-outline" href="#contato">Pode perguntar <span aria-hidden="true">↗</span></a></div><div class="faq-list">
-      <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Quanto tempo leva para ficar pronto?</span><span class="faq-plus" aria-hidden="true">+</span></button><div class="faq-answer"><div><p>O prazo depende do escopo e dos materiais do projeto. Cada serviço tem uma estimativa inicial; depois do briefing, definimos juntos um cronograma realista.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Posso pedir ajustes durante o desenvolvimento?</span><span class="faq-plus" aria-hidden="true">+</span></button><div class="faq-answer"><div><p>Sim. A proposta descreve as etapas de revisão previstas, e compartilhamos versões ao longo do processo para que as decisões aconteçam com clareza.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Hospedagem e domínio estão incluídos?</span><span class="faq-plus" aria-hidden="true">+</span></button><div class="faq-answer"><div><p>Ajudamos você a escolher e configurar hospedagem e domínio. A contratação fica vinculada ao seu nome e o formato é combinado na proposta conforme as necessidades do projeto.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Vocês fazem manutenção depois da entrega?</span><span class="faq-plus" aria-hidden="true">+</span></button><div class="faq-answer"><div><p>Sim. Podemos orientar sua equipe ou combinar suporte e manutenção contínuos. Conversamos sobre a melhor rotina para o seu site.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Como posso falar com a equipe?</span><span class="faq-plus" aria-hidden="true">+</span></button><div class="faq-answer"><div><p>Você pode usar o formulário, mandar um e-mail ou iniciar uma conversa pelo WhatsApp. Retornamos assim que possível em horário comercial.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" aria-expanded="false"><span>Como funciona o orçamento?</span><span class="faq-plus" aria-hidden="true">+</span></button><div class="faq-answer"><div><p>Primeiro entendemos seu objetivo, o que precisa ser feito e as prioridades. Em seguida enviamos uma proposta personalizada, sem compromisso, com escopo, etapas e prazo.</p></div></div></div>
-    </div></div></section>
-    <section class="section contact-section" id="contato"><div class="container contact-grid"><div class="contact-copy"><span class="eyebrow">Vamos conversar</span><h2>Seu projeto começa com uma boa conversa.</h2><p>Conte um pouco do que você tem em mente. A gente responde com atenção e ajuda você a encontrar o melhor caminho.</p><div class="contact-links"><a class="contact-link" data-email-link href="mailto:oi@orbitaweb.com.br"><span class="service-icon icon">✉</span><span data-email>oi@orbitaweb.com.br</span></a><a class="contact-link" data-whatsapp-link href="https://wa.me/5511999999999" target="_blank" rel="noopener"><span class="service-icon icon">↗</span><span>Chamar no WhatsApp</span></a></div><div class="socials" aria-label="Redes sociais"><a data-instagram href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">ig</a><a data-linkedin href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a data-behance href="https://behance.net/" target="_blank" rel="noopener" aria-label="Behance">Be</a></div></div>
-      <form class="contact-form js-contact-form" id="contact-form"><div class="field"><label for="name">Seu nome</label><input id="name" name="name" autocomplete="name" placeholder="Como podemos chamar você?" required></div><div class="field"><label for="email">Seu e-mail</label><input id="email" type="email" name="email" autocomplete="email" placeholder="voce@exemplo.com" required></div><div class="field full"><label for="service">Tipo de serviço</label><select id="service" name="service" required><option value="" disabled selected>Selecione uma opção</option><option>Site institucional</option><option>Landing page</option><option>Site completo</option><option>Marketplace / e-commerce</option><option>Melhoria de site existente</option><option>Projeto sob medida</option><option>Google Meu Negócio</option><option>Pacote Site + Google Meu Negócio</option><option>Pacote Site + Google Meu Negócio + Social Media</option><option>Plano de Social Media</option><option>Bot de Atendimento</option><option>Ainda não sei</option></select></div><div class="field full"><label for="message">Conte um pouco sobre sua ideia</label><textarea id="message" name="message" placeholder="O que você gostaria de criar?" required></textarea></div><button class="btn" type="submit">Enviar pelo WhatsApp <span aria-hidden="true">↗</span></button><p class="form-note">Ao enviar, seu aplicativo do WhatsApp será aberto com a mensagem preenchida.</p></form>
-    </div></section>
-  </main>
-  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#inicio"><span class="brand-mark"><img src="orbitaweb-icone.svg" alt="" width="34" height="34"></span><span data-brand>Órbita Web</span></a><span>© <span id="year"></span> <span data-brand>Órbita Web</span>. Feito com cuidado.</span><div class="footer-links"><a href="#servicos">Serviços</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></div></div></footer>
-  <script src="script.js" defer></script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+</svg>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="brand" href="#inicio" aria-label="Udicode Studio, voltar ao início">
+      <img src="udicode-icone.svg" alt="" width="36" height="36">
+      <span data-brand-name data-wordmark>Udicode Studio</span>
+    </a>
+    <nav class="main-nav" aria-label="Principal" data-nav></nav>
+    <div class="header-actions">
+      <button type="button" class="btn btn-secondary btn-icon theme-toggle" data-theme-toggle aria-label="Ativar tema escuro" title="Ativar tema escuro">
+        <svg class="icon icon-moon" width="20" height="20" stroke-width="2" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon icon-sun" width="20" height="20" stroke-width="2" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <a class="btn btn-primary header-wa" data-wa-contact href="#" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+        <svg class="icon" width="18" height="18" stroke-width="2" aria-hidden="true"><use href="#i-chat"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <a href="#contato" class="btn btn-primary header-cta">Pedir orçamento</a>
+      <button type="button" class="btn btn-secondary btn-icon menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="menu-movel" aria-label="Abrir menu">
+        <svg class="icon icon-open" width="22" height="22" stroke-width="2" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" width="22" height="22" stroke-width="2" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="menu-movel" class="mobile-nav" aria-label="Principal (celular)" hidden>
+    <div data-nav-mobile style="display:contents"></div>
+    <a href="#contato" class="btn btn-primary">Pedir orçamento</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section id="inicio" class="container hero" aria-labelledby="t-hero">
+  <div class="hero-grid">
+    <div class="hero-copy" data-reveal>
+      <span class="eyebrow eyebrow-muted" data-place>Uberlândia · Triângulo Mineiro</span>
+      <h1 id="t-hero">Você fala direto com quem faz o seu site.</h1>
+      <p class="hero-slogan">Ideias que ganham espaço na internet.</p>
+      <p class="hero-lead">Sites, lojas virtuais e presença no Google para profissionais autônomos, pequenos negócios e empresas, do primeiro briefing ao suporte depois da entrega. Atendimento online ou presencial em Uberlândia.</p>
+      <div class="hero-actions">
+        <a href="#monte" class="btn btn-primary btn-lg">Montar projeto <svg class="icon" width="18" height="18" stroke-width="2.25" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="#servicos" class="btn btn-secondary btn-lg">Ver serviços</a>
+      </div>
+      <div class="hero-team">
+        <ul class="initials" data-hero-team aria-hidden="true"></ul>
+        <p data-hero-team-text>A mesma equipe cuida do seu projeto do começo ao fim. Sem intermediários.</p>
+      </div>
+    </div>
+    <figure class="spec" data-reveal aria-labelledby="spec-cap">
+      <div class="spec-head">
+        <span class="spec-stamp">Exemplo</span>
+        <span class="spec-doc">Ficha de projeto</span>
+      </div>
+      <div class="spec-body" data-hero-spec></div>
+      <figcaption id="spec-cap" class="spec-cap">Ficha de exemplo com os valores de referência da página. A sua é montada a partir do briefing.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="quem-somos" class="section" aria-labelledby="t-quem">
+  <div class="container split">
+    <div class="split-label"><span class="eyebrow">01 · Quem somos</span></div>
+    <div class="split-body" data-reveal>
+      <h2 id="t-quem" class="about-title">Três pessoas cuidando do seu projeto, do primeiro contato ao site no ar.</h2>
+      <p class="about-lead">O Udicode Studio é uma equipe brasileira e independente que cuida de cada projeto de ponta a ponta: entendemos o seu negócio, desenhamos a experiência e escrevemos o código. Você fala direto com quem faz, sem intermediários.</p>
+      <ul class="pillars">
+        <li><h3>Quem atende é quem faz</h3><p>O seu pedido não é repassado para terceiros. Você conversa com a própria equipe que faz o site.</p></li>
+        <li><h3>Proposta por escrito antes de começar</h3><p>Escopo, prazo e investimento ficam combinados no papel antes da primeira linha de código.</p></li>
+        <li><h3>Online ou presencial</h3><p>A conversa pode ser pelo WhatsApp ou pessoalmente em Uberlândia, como for melhor para você.</p></li>
+      </ul>
+      <h3 class="team-title">A equipe</h3>
+      <ul class="team" data-team></ul>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="section" aria-labelledby="t-servicos">
+  <div class="container">
+    <div class="split section-head">
+      <div class="split-label"><span class="eyebrow">02 · O que fazemos</span></div>
+      <div class="split-body" data-reveal>
+        <h2 id="t-servicos" class="h2">Serviços para cada etapa da sua presença digital.</h2>
+        <p class="lead">Valores e prazos são referências. O orçamento final depende do escopo de cada projeto.</p>
+        <p class="lead-note" data-services-note hidden></p>
+      </div>
+    </div>
+    <div class="services" data-services></div>
+    <article id="sob-medida" class="custom" aria-labelledby="t-sob-medida" data-reveal>
+      <div class="custom-main">
+        <span class="kicker" data-custom-kicker>Sob medida</span>
+        <h3 id="t-sob-medida" data-custom-name>Projeto sob medida</h3>
+        <div data-custom style="display:contents"></div>
+      </div>
+      <div class="premium">
+        <div class="premium-head">
+          <h4>Complementos Premium</h4>
+          <span>Podem ser somados a qualquer serviço</span>
+        </div>
+        <div data-premium style="display:contents"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="pacotes" class="section" aria-labelledby="t-pacotes">
+  <div class="container">
+    <div class="split section-head">
+      <div class="split-label"><span class="eyebrow">03 · Níveis de escopo</span></div>
+      <div class="split-body" data-reveal>
+        <h2 id="t-pacotes" class="h2">Três níveis de escopo para orientar a conversa.</h2>
+        <p class="lead">Cada nível corresponde a serviços da lista acima e parte do valor de referência deles. O escopo e o prazo são confirmados na proposta.</p>
+      </div>
+    </div>
+    <div class="packages" data-packages data-reveal></div>
+    <div class="optionals-row">
+      <span id="t-opcionais">Opcionais em qualquer nível</span>
+      <ul class="optionals" data-optionals aria-labelledby="t-opcionais"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="monte" class="section" aria-labelledby="t-monte">
+  <div class="container">
+    <div class="split section-head">
+      <div class="split-label"><span class="eyebrow">04 · Monte seu projeto</span></div>
+      <div class="split-body" data-reveal>
+        <h2 id="t-monte" class="h2">Conte o que você precisa e envie pelo WhatsApp.</h2>
+        <p class="lead">Três passos curtos. Montamos a mensagem para você, e o orçamento vem depois da conversa.</p>
+      </div>
+    </div>
+    <div class="builder" data-builder>
+      <fieldset class="builder-step">
+        <legend><span class="step-num" aria-hidden="true">1</span>O que você precisa?</legend>
+        <div class="needs" data-needs></div>
+      </fieldset>
+      <fieldset class="builder-step">
+        <legend><span class="step-num" aria-hidden="true">2</span>O que o site precisa fazer? <span class="optional">Opcional, marque quantos quiser</span></legend>
+        <div class="modules" data-modules></div>
+      </fieldset>
+      <div class="builder-step">
+        <label class="step-label" for="f-negocio"><span class="step-num" aria-hidden="true">3</span>Seu negócio e sua cidade <span class="optional">Opcional</span></label>
+        <input id="f-negocio" class="input builder-about" type="text" autocomplete="organization" placeholder="Ex.: salão de beleza em Uberlândia" data-about>
+      </div>
+      <aside class="summary" id="resumo" aria-labelledby="t-resumo">
+        <div class="summary-col">
+          <div class="summary-head">
+            <h3 id="t-resumo">Resumo</h3>
+            <span aria-live="polite" data-picked-count>Nada escolhido ainda</span>
+          </div>
+          <div data-picked-wrap hidden style="display:contents">
+            <ul class="picked" data-picked></ul>
+            <button type="button" class="btn btn-ghost" data-clear>Limpar seleção</button>
+          </div>
+          <p class="muted summary-empty" data-picked-empty>Escolha no passo 1 o que você precisa. Os módulos do passo 2 são opcionais.</p>
+        </div>
+        <div class="summary-col">
+          <div data-message-wrap hidden>
+            <p class="message-label">Mensagem que será enviada</p>
+            <p class="message-preview" data-message></p>
+          </div>
+          <a class="btn btn-primary btn-lg" data-builder-link href="#monte" target="_blank" rel="noopener" aria-disabled="true" aria-describedby="builder-reason">
+            <svg class="icon" width="18" height="18" stroke-width="2" aria-hidden="true"><use href="#i-chat"/></svg>
+            Enviar pelo WhatsApp
+          </a>
+          <p class="small-note" id="builder-reason" data-builder-reason aria-live="polite">Para enviar, escolha no passo 1 o que você precisa.</p>
+          <p class="small-note">A mensagem não inclui valores. O orçamento é enviado depois que entendermos o escopo.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <div class="builder-bar" data-builder-bar hidden>
+    <span class="builder-bar-count" data-bar-count>Nada escolhido ainda</span>
+    <a class="builder-bar-summary" href="#resumo">Ver resumo</a>
+    <a class="btn btn-primary" data-bar-link href="#monte" target="_blank" rel="noopener" aria-disabled="true" aria-describedby="builder-reason">
+      <svg class="icon" width="18" height="18" stroke-width="2" aria-hidden="true"><use href="#i-chat"/></svg>
+      Enviar
+    </a>
+  </div>
+</section>
+
+<section id="como-funciona" class="section" aria-labelledby="t-como">
+  <div class="container">
+    <div class="split section-head" style="margin-bottom:48px">
+      <div class="split-label"><span class="eyebrow">05 · Como funciona</span></div>
+      <div class="split-body" data-reveal>
+        <h2 id="t-como" class="h2">Cinco etapas, do briefing ao suporte.</h2>
+      </div>
+    </div>
+    <ol class="steps" data-steps data-reveal></ol>
+  </div>
+</section>
+
+<section id="faq" class="section" aria-labelledby="t-faq">
+  <div class="container split">
+    <div class="split-label"><span class="eyebrow">06 · Perguntas frequentes</span></div>
+    <div class="split-body">
+      <h2 id="t-faq" class="h2 faq-title">Dúvidas comuns antes de começar.</h2>
+      <div class="faq" data-faq></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="section" aria-labelledby="t-contato">
+  <div class="container contact-grid">
+    <div class="contact-info" data-reveal>
+      <span class="eyebrow">07 · Contato</span>
+      <h2 id="t-contato">Vamos tirar sua ideia do papel?</h2>
+      <p class="lead">Conte o que você precisa. Respondemos com as próximas etapas e uma proposta de orçamento.</p>
+      <p class="responder" data-responder hidden></p>
+      <dl class="channels">
+        <div>
+          <dt>WhatsApp</dt>
+          <dd><a class="btn btn-primary wa" data-wa-contact href="#" target="_blank" rel="noopener"><svg class="icon" width="18" height="18" stroke-width="2" aria-hidden="true"><use href="#i-chat"/></svg><span data-wa-label>Conversar com o Sidney</span></a></dd>
+        </div>
+        <div>
+          <dt>E-mail</dt>
+          <dd><a class="mail" data-mail href="#"></a></dd>
+        </div>
+        <div data-social-row hidden>
+          <dt>Redes</dt>
+          <dd data-social></dd>
+        </div>
+      </dl>
+    </div>
+
+    <form class="quote-form" data-form novalidate aria-labelledby="t-form" data-reveal>
+      <h3 id="t-form">Pedir orçamento</h3>
+      <div class="field">
+        <label for="f-nome">Nome</label>
+        <input id="f-nome" name="nome" class="input" type="text" autocomplete="name" aria-describedby="e-nome">
+        <p id="e-nome" class="field-error" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-servico">Tipo de serviço</label>
+        <select id="f-servico" name="servico" class="input" aria-describedby="e-servico">
+          <option value="">Selecione um serviço</option>
+        </select>
+        <p id="e-servico" class="field-error" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-mensagem">Mensagem <span class="optional">Opcional</span></label>
+        <textarea id="f-mensagem" name="mensagem" class="input" rows="4" aria-describedby="e-mensagem" placeholder="Conte um pouco sobre o seu negócio e o que você precisa."></textarea>
+        <p id="e-mensagem" class="field-error" hidden></p>
+      </div>
+      <div class="field">
+        <label for="f-email">E-mail <span class="optional">Opcional, se preferir receber a proposta por e-mail</span></label>
+        <input id="f-email" name="email" class="input" type="email" autocomplete="email" inputmode="email" aria-describedby="e-email">
+        <p id="e-email" class="field-error" hidden></p>
+      </div>
+      <button type="submit" class="btn btn-primary">
+        <svg class="icon" width="18" height="18" stroke-width="2" aria-hidden="true"><use href="#i-chat"/></svg>
+        Pedir orçamento pelo WhatsApp
+      </button>
+      <p class="form-status" role="status" data-form-status hidden>Abrimos o WhatsApp com a sua mensagem. Se não abriu, <a data-form-link href="#" target="_blank" rel="noopener">toque aqui</a>.</p>
+      <p class="small-note">Seus dados são usados apenas para responder ao seu pedido.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <a class="footer-brand" href="#inicio" aria-label="Udicode Studio, voltar ao início">
+        <img src="udicode-icone.svg" alt="" width="48" height="48">
+        <span class="text"><strong data-brand-name data-wordmark>Udicode Studio</strong><small>Ideias que ganham espaço na internet.</small></span>
+      </a>
+      <nav class="footer-nav" aria-label="Rodapé"><ul data-nav-footer></ul></nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> <span data-brand-name>Udicode Studio</span>. Todos os direitos reservados.</span>
+      <span>Feito em <span data-place>Uberlândia · Triângulo Mineiro</span>.</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
-
-
-
-
-
-
-
