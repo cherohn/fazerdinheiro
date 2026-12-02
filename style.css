@@ -478,3 +478,22 @@ textarea.input { min-height: 132px; padding-top: 10px; resize: vertical; }
 
 /* Logotipo: "Udicode" em 800, "Studio" em 400. */
 .brand .wordmark-rest, .footer-brand .wordmark-rest { font-weight: 400; }
+
+/* ── serviços: carrossel de arrastar no celular ──────── */
+.services-nav { display: none; }
+@media (max-width: 719.98px) {
+  .services {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%; gap: 12px;
+    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    margin: 0 calc(-1 * var(--pad-x)); padding: 4px var(--pad-x) 12px; scroll-padding: 0 var(--pad-x);
+    scrollbar-width: none;
+  }
+  .services::-webkit-scrollbar { display: none; }
+  .services:focus-visible { outline-offset: -2px; }
+  .service { scroll-snap-align: start; }
+  .services-nav { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+  .services-count { font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; min-width: 4.5em; }
+  .services-hint { flex: 1; font-size: 14px; color: var(--color-muted); }
+  .services-prev .icon { transform: rotate(180deg); }
+  .services-nav .btn:disabled { opacity: 1; color: var(--color-muted); border-color: var(--color-divider); }
+}

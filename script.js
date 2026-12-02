@@ -193,6 +193,30 @@
       checkList(s.includes) + meta(s, 'Prazo') + quoteBtn(s.name, 'btn-primary btn-block') + '</article>';
   }).join('');
 
+  /* Carrossel dos serviços no celular: contador e setas. No computador a grade fica normal. */
+  var track = $('[data-services]');
+  var cards = $$('.service', track);
+  var counter = $('[data-services-count]');
+  var step = function () { return cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : track.clientWidth; };
+  var current = function () { return Math.min(cards.length - 1, Math.max(0, Math.round(track.scrollLeft / (step() || 1)))); };
+  var updateCount = function () {
+    var i = current();
+    counter.textContent = (i + 1) + ' de ' + cards.length;
+    $('[data-services-prev]').disabled = i === 0;
+    $('[data-services-next]').disabled = i === cards.length - 1;
+  };
+  var goTo = function (i) { track.scrollTo({ left: i * step(), behavior: reduceMotion() ? 'auto' : 'smooth' }); };
+  var scrollTimer;
+  track.addEventListener('scroll', function () { clearTimeout(scrollTimer); scrollTimer = setTimeout(updateCount, 60); }, { passive: true });
+  $('[data-services-prev]').addEventListener('click', function () { goTo(current() - 1); });
+  $('[data-services-next]').addEventListener('click', function () { goTo(current() + 1); });
+  track.addEventListener('keydown', function (e) {
+    if (e.target !== track) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); goTo(current() + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(current() - 1); }
+  });
+  updateCount();
+
   if (cp.kicker) $('[data-custom-kicker]').textContent = cp.kicker;
   if (cp.name) $('[data-custom-name]').textContent = cp.name;
   $('[data-custom]').innerHTML =

@@ -123,7 +123,13 @@
         <p class="lead-note" data-services-note hidden></p>
       </div>
     </div>
-    <div class="services" data-services></div>
+    <div class="services" data-services role="region" aria-roledescription="carrossel" aria-label="Serviços" tabindex="0"></div>
+    <div class="services-nav" data-services-nav>
+      <span class="services-count" data-services-count aria-live="polite">1 de 8</span>
+      <span class="services-hint">Arraste para o lado</span>
+      <button type="button" class="btn btn-secondary btn-icon services-prev" data-services-prev aria-label="Serviço anterior"><svg class="icon" width="18" height="18" stroke-width="2.25" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="btn btn-secondary btn-icon" data-services-next aria-label="Próximo serviço"><svg class="icon" width="18" height="18" stroke-width="2.25" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
     <article id="sob-medida" class="custom" aria-labelledby="t-sob-medida" data-reveal>
       <div class="custom-main">
         <span class="kicker" data-custom-kicker>Sob medida</span>
